@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css?_v=20250508090359">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250508090359">
+	<title>Logos School</title>
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<a href="index.html" class="logo">
+						<img src="img/svg/logo.svg" alt="Логотип сайта">
+					</a>
+
+					<!-- Меню -->
+
+					<div class="menu-drop">
+
+						<nav class="menu">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#courses" class="menu__link">Переваги</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#education-benefits" class="menu__link">Про школу</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#reviews" class="menu__link">Відгуки</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#reach-us" class="menu__link">Контакти</a>
+								</li>
+							</ul>
+						</nav>
+
+						<!-- Додавання кнопки до випадаючого меню на 375 і менше -->
+
+						<button class="header__info-btn open-popUp block-mobile-375" aria-label="Спробувати безкоштовно">Спробувати
+							<span>безкоштовно</span></button>
+
+						<!-- Додавання кнопки з номерами до виалаючого меню на 992 і менше -->
+
+						<div class="header__info-numbers numbers mobile-flex">
+							<div class="numbers__toggle">
+								<span class="numbers__icon"><i class="_icon-phone"></i></span>
+								<span class="numbers__number">050 362 69 62</span>
+								<span class="numbers__arrow"><i class="_icon-arrow"></i></span>
+							</div>
+
+							<ul class="numbers__dropdown">
+								<li class="numbers__item">097 53 43 432</li>
+								<li class="numbers__item">067 00 96 600</li>
+							</ul>
+						</div>
+
+					</div>
+
+					<!-- Номер телефону та кнопка "Спробувати безкоштовно" -->
+
+					<div class="header__info">
+						<div class="header__info-numbers numbers mobile-none">
+							<div class="numbers__toggle">
+								<span class="numbers__icon"><i class="_icon-phone"></i></span>
+								<span class="numbers__number">050 362 69 62</span>
+								<span class="numbers__arrow"><i class="_icon-arrow"></i></span>
+							</div>
+
+							<ul class="numbers__dropdown">
+								<li class="numbers__item">097 53 43 432</li>
+								<li class="numbers__item">067 00 96 600</li>
+							</ul>
+						</div>
+
+						<button class="header__info-btn open-popUp none-mobile-375" data-source="Хедер" aria-label="Спробувати безкоштовно">Спробувати
+							<span>безкоштовно</span></button>
+
+						<div id="nav-icon3">
+							<span></span>
+							<span></span>
+							<span></span>
+							<span></span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<div class="popup-overlay">
+				<div class="form">
+					<p><button class="close-btn">×</button>
+					</p>
+
+					<div class="form__inputs">
+						<p><span class="wpcf7-form-control-wrap" data-name="full-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required your-class" aria-required="true" aria-invalid="false" placeholder="ПІБ" value="" type="text" name="full-name"></span><br>
+							<span class="wpcf7-form-control-wrap" data-name="phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel your-class" id="phone" aria-required="true" aria-invalid="false" placeholder="+38 (099) 123 45 67" value="" type="tel" name="phone"></span><br>
+							<span class="wpcf7-form-control-wrap" data-name="class"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Клас" value="" type="text" name="class"></span><br>
+							<span class="wpcf7-form-control-wrap" data-name="city"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Місто" value="" type="text" name="city"></span>
+						</p>
+					</div>
+					<div class="form__wrapper">
+						<p class="form-choose-text">Обери, де зручніше зв'язатися:
+						</p>
+
+						<div class="custom-checkboxes">
+							<p><span class="wpcf7-form-control-wrap" data-name="contact"><span class="wpcf7-form-control wpcf7-checkbox wpcf7-validates-as-required wpcf7-not-valid" aria-describedby="wpcf7-f231-o2-ve-contact"><span class="wpcf7-list-item first"><label><input type="checkbox" name="contact[]" value="Дзвінок"><span class="wpcf7-list-item-label">Дзвінок</span></label></span><span class="wpcf7-list-item"><label><input type="checkbox" name="contact[]" value="Telegram"><span class="wpcf7-list-item-label">Telegram</span></label></span><span class="wpcf7-list-item last"><label><input type="checkbox" name="contact[]" value="Viber"><span class="wpcf7-list-item-label">Viber</span></label></span></span><span class="wpcf7-not-valid-tip" aria-hidden="true">Будь ласка, заповніть це поле.</span></span>
+							</p>
+						</div>
+					</div>
+
+					<input type="hidden" name="source" id="popup-source">
+
+					<p><input class="wpcf7-form-control wpcf7-submit has-spinner form-btn" type="submit" value="Спробувати безкоштовно"><span class="wpcf7-spinner"></span>
+					</p>
+				</div>
+			</div>
+
+			<!--  -->
+
+			<section class="main">
+				<div class="main__container">
+					<img src="img/main/main-star-01.webp" class="main-star01" alt="">
+					<img src="img/main/main-star-02.webp" class="main-star02" alt="">
+					<div class="main__blocks">
+
+						<div class="main__top">
+							<div class="main__top-wrap">
+								<h1 class="main__top-title">
+									Час приймати великі рішення
+								</h1>
+
+								<div class="main__top-subtitle">
+									Так, саме ти вирішуєш, в якій школі навчатися
+								</div>
+							</div>
+
+							<div class="main__top-prefer none-mobile">
+								<img src="img/main/Pointer.webp" class="pointer" alt="">
+
+								<div class="main__top-prefer-info">
+									<div class="main__top-prefer-info__title">І ось правда:</div>
+									<p class="main__top-prefer-info__subtitle">Logos School — це найкраще, що ти можеш
+										обрати. Без перебільшень.</p>
+								</div>
+							</div>
+
+						</div>
+
+						<div class="main__below-wrap">
+							<div class="main__below">
+								<div class="main__below-left intro-text">
+									<img src="img/main/boy.webp" class="intro-text__picture" alt="Intro picture">
+									<div class="intro-text__blocks">
+										<div class="intro-text__block">
+											<p class="first">
+												Йо, гайз, слухайте уважно.
+												Тут не буде “нудна школа 2.0”. <br> Це - Logos, і це реально ТОП.
+											</p>
+										</div>
+
+										<div class="intro-text__block">
+											<p class="second">
+												Чому? Та бо тут усе — <br> як має бути у 21 столітті.
+											</p>
+										</div>
+
+										<div class="main__top-prefer block-mobile">
+											<img src="img/main/Pointer.webp" class="pointer" alt="">
+
+											<div class="main__top-prefer-info">
+												<div class="main__top-prefer-info__title">І ось правда:</div>
+												<p class="main__top-prefer-info__subtitle">Logos School — це найкраще,
+													<br>
+													що ти
+													можеш <br>
+													обрати. <br> Без перебільшень.
+												</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<button class="header__info-btn show-mobile" aria-label="Спробувати безкоштовно">Спробувати
+								безкоштовно</button>
+
+							<!-- Форма -->
+							<div class="main__below">
+								<div class="form">
+
+									<div class="form__inputs">
+										<p><span class="wpcf7-form-control-wrap" data-name="full-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required your-class" aria-required="true" aria-invalid="false" placeholder="ПІБ" value="" type="text" name="full-name"></span><br>
+											<span class="wpcf7-form-control-wrap" data-name="phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel your-class" id="phone" aria-required="true" aria-invalid="false" placeholder="+38 (099) 123 45 67" value="" type="tel" name="phone"></span><br>
+											<span class="wpcf7-form-control-wrap" data-name="class"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Клас" value="" type="text" name="class"></span><br>
+											<span class="wpcf7-form-control-wrap" data-name="city"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Місто" value="" type="text" name="city"></span>
+										</p>
+									</div>
+									<div class="form__wrapper">
+										<p class="form-choose-text">Обери, де зручніше зв'язатися:
+										</p>
+										<!-- <div class="custom-checkboxes">
+										<p><label class="checkbox-option"><br>
+												<span class="wpcf7-form-control-wrap" data-name="contact"><span
+														class="wpcf7-form-control wpcf7-checkbox your-class"><span
+															class="wpcf7-list-item first last"><label><input
+																	type="checkbox" name="contact[]"
+																	value="Дзвінок"><span
+																	class="wpcf7-list-item-label">Дзвінок</span></label></span></span></span><br>
+												<span class="custom-box"></span><br>
+											</label>
+										</p>
+										<p><label class="checkbox-option"><br>
+												<span class="wpcf7-form-control-wrap" data-name="contact"><span
+														class="wpcf7-form-control wpcf7-checkbox your-class"><span
+															class="wpcf7-list-item first last"><label><input
+																	type="checkbox" name="contact[]"
+																	value="Telegram"><span
+																	class="wpcf7-list-item-label">Telegram</span></label></span></span></span><br>
+												<span class="custom-box"></span><br>
+											</label>
+										</p>
+										<p><label class="checkbox-option"><br>
+												<span class="wpcf7-form-control-wrap" data-name="contact"><span
+														class="wpcf7-form-control wpcf7-checkbox your-class"><span
+															class="wpcf7-list-item first last"><label><input
+																	type="checkbox" name="contact[]" value="Viber"><span
+																	class="wpcf7-list-item-label">Viber</span></label></span></span></span><br>
+												<span class="custom-box"></span><br>
+											</label>
+										</p>
+									</div> -->
+
+										<!--  -->
+
+										<div class="custom-checkboxes">
+											<p>
+												<span class="wpcf7-form-control-wrap" data-name="contact"><span class="wpcf7-form-control wpcf7-checkbox wpcf7-validates-as-required wpcf7-not-valid" aria-describedby="wpcf7-f231-o2-ve-contact"><span class="wpcf7-list-item first"><label><input type="checkbox" name="contact[]" value="Дзвінок"><span class="wpcf7-list-item-label">Дзвінок</span></label></span><span class="wpcf7-list-item"><label><input type="checkbox" name="contact[]" value="Telegram"><span class="wpcf7-list-item-label">Telegram</span></label></span><span class="wpcf7-list-item last"><label><input type="checkbox" name="contact[]" value="Viber"><span class="wpcf7-list-item-label">Viber</span></label></span></span><span class="wpcf7-not-valid-tip" aria-hidden="true">Будь ласка,
+														заповніть
+														це поле.</span></span>
+											</p>
+										</div>
+
+
+									</div>
+									<p><input class="wpcf7-form-control wpcf7-submit has-spinner form-btn" type="submit" value="Спробувати безкоштовно"><span class="wpcf7-spinner"></span>
+									</p>
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Класи 8-10 учнів | Домашки? А що це? -->
+
+			<div class="study-room">
+				<div class="study-room__container">
+					<div class="study-room__blocks">
+						<div class="study-room__block">
+							<div class="study-room__title">
+								<img src="img/svg/star.svg" alt="">
+								<span>Класи 8-10 учнів</span>
+							</div>
+
+							<p class="study-room__descript">
+								Не натовп, не шум. Учитель реально бачить, чує, пояснює. Ти тут не “той з третього
+								ряду”, <br> а нормальний сігма-бос.
+							</p>
+						</div>
+
+						<div class="study-room__block">
+							<div class="study-room__title">
+								<img src="img/svg/star.svg" alt="">
+								<span>Домашки? А що це?</span>
+							</div>
+
+							<p class="study-room__descript">
+								Серйозно, тут усе робиться на уроці. Без “сиди вдома — рішай задачі до ночі”. Після
+								школи ти вільний — спорт, гейм, туса. <br> Як і має бути.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- В Logos School ти знайдеш друзів на все життя! -->
+
+			<section class="logos-school-promo">
+				<div class="logos-school-promo__container">
+					<img src="img/main/heart-02.svg" class="heart-left1" alt="">
+
+					<img src="img/main/heart-01.webp" class="heart-left2" alt="">
+
+					<img src="img/main/heart-03.svg" class="heart-right3" alt="">
+					<div class="logos-school-promo__wrapper">
+						<div class="logos-school-promo__blocks">
+							<h2 class="logos-school-promo__title">В Logos School ти знайдеш друзів на все життя!</h2>
+						</div>
+
+
+						<div class="logos-school-promo__btn">
+							<button class="header__info-btn open-popUp" data-source="logos-school-promo" aria-label="Спробувати безкоштовно">Спробувати
+								безкоштовно</button>
+
+							<div class="arrow-promo">
+								<img src="img/svg/arrow-promo-section.svg" alt="">
+							</div>
+						</div>
+
+						<img src="img/main/promo-picture.webp" class="promo-picture" alt="">
+
+					</div>
+				</div>
+			</section>
+
+			<!-- Діджитал-курси — не “для галочки” -->
+
+			<section class="courses" id="courses">
+				<div class="courses__container">
+					<div class="courses__blocks">
+						<div class="courses__top">
+							<h2 class="courses__title">Діджитал-курси — не “для галочки”</h2>
+							<div class="courses__subtitle">У нас усе по-справжньому:</div>
+						</div>
+
+						<div class="courses__skills-program skills-program">
+							<div class="skills-program__blocks">
+								<div class="skills-program__list">
+									<a href="#" class="skills-program__block skills-block-1">
+										<div class="skills-program__icon">
+											<img src="img/svg/programming-icon.svg" alt="Програмування">
+										</div>
+
+										<p class="skills-program__name">Програмування</p>
+									</a>
+
+									<a href="#" class="skills-program__block skills-block-2">
+										<div class="skills-program__icon">
+											<img src="img/svg/computer-literacy-icon.svg" alt="Комп’ютерна грамотність">
+										</div>
+
+										<p class="skills-program__name">Комп’ютерна грамотність</p>
+									</a>
+
+									<a href="#" class="skills-program__block skills-block-3">
+										<div class="skills-program__icon">
+											<img src="img/svg/game.svg" alt="Комп’ютерна грамотність">
+										</div>
+
+										<p class="skills-program__name">Ігри — свої, не чужі</p>
+									</a>
+								</div>
+
+								<div class="skills-program__list">
+									<a href="#" class="skills-program__block skills-block-4">
+										<div class="skills-program__icon">
+											<div class="skills-program__icon">
+												<img src="img/svg/like.svg" alt="Комп’ютерна грамотність">
+											</div>
+										</div>
+
+										<p class="skills-program__name">Як не зловити вірус в інеті <br> і не стати
+											“крінжем
+											року”</p>
+									</a>
+
+									<a href="#" class="skills-program__block skills-block-5">
+										<div class="skills-program__icon">
+											<img src="img/svg/design-icon.svg" alt="Веб-дизайн">
+										</div>
+
+										<p class="skills-program__name">Веб-дизайн</p>
+									</a>
+
+									<a href="#" class="skills-program__block skills-block-6">
+										<div class="skills-program__icon">
+											<div class="skills-program__icon">
+												<img src="img/svg/vr.svg" alt="Комп’ютерна грамотність">
+											</div>
+										</div>
+
+										<p class="skills-program__name">VR і 3D</p>
+									</a>
+								</div>
+							</div>
+						</div>
+
+
+						<div class="courses__definition">
+							<p class="courses__definition-descript"><strong>Logos</strong> — це не школа, це платформа
+								для апгрейду себе <br> і ти вирішуєш,
+								заходити
+								чи ні.</p>
+						</div>
+
+						<div class="courses__huge">
+							<button class="courses__huge-btn open-popUp" data-source="courses">Спробувати
+								безкоштовно</button>
+						</div>
+
+					</div>
+				</div>
+			</section>
+
+			<!-- Подорожі по світу? Easy! -->
+
+			<section class="journey">
+				<div class="journey__container">
+					<div class="journey__blocks">
+						<div class="journey__block journey-left">
+							<h2 class="journey__title">Подорожі по світу? Easy!</h2>
+
+							<ul class="journey-left__list">
+								<li class="journey-left__item">
+									Logos — це не просто школа, це твій паспорт у реальний світ.
+								</li>
+
+								<li class="journey-left__item">
+									Наші учні не сидять у класі, поки там хтось розказує “от в інших країнах...”.
+								</li>
+
+								<li class="journey-left__item">
+									Ми там БУВАЄМО.
+								</li>
+
+								<li class="journey-left__item">
+									Англія, Америка, Уорщина, Італія, Іспанія, Греція, Дубай, Мальта, Франція?
+								</li>
+
+								<li class="journey-left__item">
+									Були. <strong>А як багато країн нас ще чекають <br> і ти можеш відвідати їх разом із
+										нами!</strong>
+								</li>
+							</ul>
+						</div>
+
+						<div class="journey__block journey-right">
+							<div class="card-stack">
+								<div class="card">
+									<img src="img/main/photo-3.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-1.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-2.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-4.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-5.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-6.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-7.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-8.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-9.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-10.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-11.webp" alt="Фотографія">
+								</div>
+
+								<div class="card">
+									<img src="img/main/photo-12.webp" alt="Фотографія">
+								</div>
+
+							</div>
+
+							<div class="controls">
+								<button class="prev" aria-label="Назад"><i class="_icon-scroll-arrow"></i></button>
+								<span class="counter"></span>
+								<button class="next" aria-label="Вперед"><i class="_icon-scroll-arrow"></i></button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Відступ -->
+			<div class="retreat-padding">
+				<div class="retreat-padding__container">
+					<div class="retreat-padding__blocks"></div>
+				</div>
+			</div>
+
+			<!-- Вайб такий: Замість теорії — welcome to реальність -->
+
+			<div class="welcome">
+				<div class="welcome__blocks">
+					<div class="welcome__block">
+						<div class="welcome__marquee">
+							<div class="welcome__marquee-track">
+								<p>Вайб такий: Замість теорії — welcome to реальність</p>
+								<p>Вайб такий: Замість теорії — welcome to реальність</p>
+								<p>Вайб такий: Замість теорії — welcome to реальність</p>
+								<p>Вайб такий: Замість теорії — welcome to реальність</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Технології? Не жартуй, тут кіберпанк. -->
+
+			<div class="education-benefits" id="education-benefits">
+				<div class="education-benefits__container">
+					<div class="education-benefits__blocks">
+						<div class="education-benefits__block retreat-first animate">
+							<div class="education-benefits__info blue-screen first-info text-item animate">
+								<h2 class="education-benefits__title">
+									Технології? Не жартуй, тут кіберпанк.
+								</h2>
+
+								<ul class="education-benefits__list text-item animate">
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>VR-окуляри? Є.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>3D-принтер? Є.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Програмування, створення ігор, сайти? <br> Вже у плані.</p>
+									</li>
+								</ul>
+							</div>
+
+							<div class="education-benefits__picture">
+								<div class="dog-picture">
+									<img src="img/main/dog.webp" alt="">
+								</div>
+
+								<div class="robot-picture">
+									<img src="img/main/robot.webp" alt="">
+								</div>
+
+								<img src="img/main/educ-benefits-boy.webp" alt="">
+
+								<div class="portal-picture">
+									<img src="img/main/portal.webp" alt="">
+								</div>
+
+								<div class="arrow-red">
+									<img src="img/main/arr-01.webp" alt="">
+								</div>
+
+								<div class="arrow-red2">
+									<img src="img/main/arr-02.webp" alt="">
+								</div>
+							</div>
+						</div>
+
+						<div class="education-benefits__block retreat-block-2">
+							<div class="education-benefits__picture-2">
+								<img src="img/main/educ-benefits-girl.webp" alt="">
+							</div>
+
+							<div class="education-benefits__info second-info text-item animate">
+								<h2 class="education-benefits__title">
+									Ставлення вчителів до тебе — не крінж.
+								</h2>
+
+								<ul class="education-benefits__list">
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Ніхто не буде ціплятись “чого ти не такий, як усі?”.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Тут кайф у тому, що ти інший.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Ми це бачимо і допомагаємо розкачати твою унікальність</p>
+									</li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="educ-benefits__block retreat-block-3 animate">
+							<div class="education-benefits__info yellow-screen">
+								<ul class="education-benefits__list third-info text-item animate">
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Уроки не для “відсидіти”.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Знаєш стан, коли “коли вже дзвоник” — забудь.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Тут уроки = реальний двіж.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<strong>Увімкненість 100%, бо цікаво, <br> а не “бо треба”.</strong>
+									</li>
+								</ul>
+							</div>
+
+							<div class="education-benefits__picture-3">
+								<div class="image-inner">
+									<img src="img/main/educ-benefits-03.webp" alt="">
+								</div>
+							</div>
+						</div>
+
+						<div class="education-benefits__block retreat-block-4">
+							<div class="education-benefits__picture-4">
+								<div class="image-inner">
+									<img src="img/main/educ-benefits-04.webp" alt="">
+								</div>
+							</div>
+
+							<div class="education-benefits__info fourth-info text-item animate">
+								<h2 class="education-benefits__title">
+									Відстаєш десь? Та без паніки
+								</h2>
+
+								<ul class="education-benefits__list education-benefits__list-last">
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>У нас тебе не кидають з фразою “сам винен”.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Тут реально допомагають, пояснюють, розрулюють</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<p>Ти вирівнюєшся — як ракета.</p>
+									</li>
+
+									<li class="education-benefits__item">
+										<img src="img/svg/star.svg" alt="">
+										<div>
+											<strong>
+												І найголовніше — тебе чують.
+											</strong>
+											<p>Не “мама сказала”! А ти сам вирішуєш. Твоя думка важлива.</p>
+										</div>
+
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+				<div class="courses__huge">
+					<div class="courses__huge__container">
+						<div class="courses__huge-blocks">
+							<button class="courses__huge-btn open-popUp" data-source="education-benefits">Спробувати
+								безкоштовно</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Ти вже не дитина — ти людина, яка вибирає. -->
+
+			<section class="choices">
+				<div class="choices__container">
+					<div class="choices__blocks">
+						<div class="choices__top">
+							<h2 class="choices__title">Ти вже не дитина — ти людина, <br> яка вибирає.</h2>
+							<div class="choices__subtitle">І ми це поважаємо.</div>
+
+							<div class="star-yellow-big">
+								<img src="img/main/star-orange.webp" alt="">
+							</div>
+
+							<div class="star-yellow-small">
+								<img src="img/main/star-orange-small.webp" alt="">
+							</div>
+						</div>
+
+						<div class="choices__list">
+							<div class="choices__item-wrap">
+								<div class="choices__item">
+									<h3 class="choices__item-title">Хочеш сам обирати, що качати? Без питань.</h3>
+
+									<div class="choices__item-info">
+										<div class="choices__item-icon">
+											<img src="img/main/choices-1.webp" alt="">
+										</div>
+										<p>
+											Відчуваєш, що математика пливе? Додамо часу. Любиш дизайн — буде більше
+											дизайну.
+											У Logos ти кермуєш, а не “як пливе — так <br> і буде”.
+										</p>
+									</div>
+								</div>
+
+								<div class="choices__picture1">
+									<img src="img/main/courses__picture1.webp" alt="">
+								</div>
+							</div>
+
+							<div class="choices__item-wrap">
+
+								<div class="choices__picture2">
+									<img src="img/main/courses__picture2.webp" alt="">
+								</div>
+
+								<div class="choices__item">
+									<h3 class="choices__item-title">Англійська — не “London is the capital” </h3>
+
+									<div class="choices__item-info">
+										<div class="choices__item-icon">
+											<img src="img/main/choices-2.webp" alt="">
+										</div>
+										<p>
+											Реально качаєш мовні скіли. Говориш, слухаєш, дивишся фільми
+											англійською.
+											Після
+											Logos ти шариш англійську, як свій Discord.
+										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="pc-decor-splash-orange">
+								<img src="img/main/splash-orange.webp" alt="">
+							</div>
+						</div>
+
+						<div class="choices__text">
+							<p>Навіть дихаєш англійською...</p>
+						</div>
+
+
+						<div class="mobile-big-decor-top">
+							<img src="img/main/big-decor.webp" alt="">
+						</div>
+					</div>
+				</div>
+
+				<!-- Design -->
+
+
+				<div class="pc-decor-splash">
+					<img src="img/main/splash-02.webp" alt="">
+				</div>
+
+
+				<div class="mobile-decor-splash-left">
+					<img src="img/main/splash-02.webp" alt="">
+				</div>
+
+
+				<div class="mobile-decor-splash-right">
+					<img src="img/main/splash-02.webp" alt="">
+				</div>
+
+				<div class="big-decor">
+					<img src="img/main/big-decor.webp" alt="">
+				</div>
+
+				<div class="mobile-big-decor-01">
+					<img src="img/main/big-decor.webp" alt="">
+				</div>
+
+
+				<div class="small-decor">
+					<img src="img/main/small-decor.webp" alt="">
+				</div>
+			</section>
+
+			<!-- А що ще...? -->
+
+			<section class="about-extra">
+				<div class="about-extra_wrap">
+					<div class="about-extra__bg-track">
+						<img src="img/main/blue-waves.webp" alt="" class="about-extra__bg">
+						<img src="img/main/blue-waves.webp" alt="" class="about-extra__bg">
+
+					</div>
+
+					<div class="about-extra__wrapper">
+						<div class="about-extra__container">
+							<div class="about-extra__blocks">
+
+								<h2 class="about-extra__title">А що ще...?</h2>
+
+								<div class="about-extra__list">
+									<div class="about-extra__item">
+										<div class="about-extra__item-content">
+											<h3 class="about-extra__subtitle">Екскурсії? Але без крінжу.</h3>
+											<div class="about-extra__item-content-text">
+												<p class="about-extra__text">У Logos ти не ідеш “дивитися музей
+													лопат”.
+													Ти
+													бачиш
+													реальні бізнеси. Як заробляються великі гроші. Як пацюють
+													компанії.
+												</p>
+
+												<p class="about-extra__text">І ловиш: “Окей, це моє” або “Нє, я
+													зроблю
+													краще”.
+												</p>
+
+												<p class="about-extra__text">Це як у симуляторі життя, тільки в
+													реалі.
+												</p>
+											</div>
+										</div>
+
+										<div class="about-extra__wrap-picture1 item-right animate">
+											<div class="about-extra__rotate1">
+												<img src="img/main/about-extra-01.webp" alt="Фото" class="about-extra__image about-extra__image1">
+											</div>
+										</div>
+									</div>
+
+									<div class="about-extra__item">
+										<div class="about-extra__wrap-picture2 item-left animate">
+											<div class="about-extra__rotate2">
+												<img src="img/main/about-extra-02.webp" alt="Фото" class="about-extra__image about-extra__image2">
+											</div>
+										</div>
+
+										<div class="about-extra__item-content">
+											<h3 class="about-extra__subtitle">Креатив? Увімкнено 24/7</h3>
+											<div class="about-extra__item-content-text">
+												<p class="about-extra__text">Зубрити? Крінж. Думати своє - ТОП. У
+													нас <br> є
+													сесії,
+													де ти вигадуєш, тестуєш, показуєш.</p>
+
+												<p class="about-extra__text">І це не “давайте поаплодуємо Маші”. Це
+													прям
+													як
+													презентація на стартап-форумі. <br> Ти виступаєш, тебе слухають.
+												</p>
+
+												<p class="about-extra__text">Всі ловлять вайб.</p>
+											</div>
+										</div>
+									</div>
+
+									<div class="about-extra__item">
+										<div class="about-extra__item-content">
+											<h3 class="about-extra__subtitle">Logos — не просто школа </h3>
+											<div class="about-extra__item-content-text">
+												<p class="about-extra__text">Це прокачка тебе самого. Ти не тінь у
+													кутку. Ти
+													—
+													голос, який чутно.</p>
+
+												<p class="about-extra__text">І ловиш: “Окей, це моє” або “Нє, я
+													зроблю
+													краще”.
+												</p>
+
+												<p class="about-extra__text">Хочеш бути дизайнером? Погнали.
+													Айтішником?
+													Простіше простого. Підприємцем? Ми вже тримаємо фліпчарт <br> і
+													маркер.
+												</p>
+											</div>
+										</div>
+
+										<div class="about-extra__wrap-picture3 item-right animate">
+											<div class="about-extra__rotate3">
+												<img src="img/main/yellow-paper-clip.webp" class="paper-clip" alt="">
+												<img src="img/main/yellow-paper-clip2.webp" class="paper-clip2" alt="">
+
+												<img src="img/main/about-extra-03.webp" alt="Фото" class="about-extra__image about-extra__image3">
+
+
+											</div>
+										</div>
+									</div>
+
+									<div class="about-extra__item">
+										<div class="about-extra__wrap-picture4 item-left animate">
+											<div class="about-extra__rotate4">
+
+												<div class="about-extra__pic-rotate">
+													<img src="img/main/about-extra-04.webp" alt="Фото" class="about-extra__image about-extra__image4">
+
+													<div>
+														<img src="img/main/yellow-paper-clip.webp" class="paper-clip" alt="">
+														<img src="img/main/yellow-paper-clip2.webp" class="paper-clip2" alt="">
+													</div>
+												</div>
+
+											</div>
+										</div>
+
+										<div class="about-extra__item-content">
+											<h3 class="about-extra__subtitle">Захист проєктів? Це не контрольна — <br>
+												це
+												шоу
+											</h3>
+											<div class="about-extra__item-content-text">
+												<p class="about-extra__text">Сцена. Прожектор. Ти пояснюєш, чому
+													твій
+													проєкт
+													—
+													це must-have.</p>
+
+												<p class="about-extra__text">Не боїшся. Не хвилюєшся. Бо ти
+													прокачаний.
+													І
+													знаєш,
+													що робиш. Всі дивляться і думають “оце сігма”.
+												</p>
+
+											</div>
+										</div>
+									</div>
+								</div>
+
+							</div>
+						</div>
+					</div>
+
+					<!-- <div class="retreat">
+						<div class="retreat__container">
+							<div class="retreat__blocks"></div>
+						</div>
+					</div> -->
+				</div>
+
+				<div class="about-extra2__blocks">
+					<div class="courses__huge">
+						<div class="courses__huge__container">
+							<div class="courses__huge-blocks">
+								<button class="courses__huge-btn open-popUp" data-source="about-extra">Спробувати
+									безкоштовно</button>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Logos School у соцмережах: -->
+
+			<section class="logos-social">
+				<div class="logos-social__container">
+					<div class="logos-social__wrapp">
+						<div class="logos-social__blocks">
+							<div class="logos-social__left">
+								<h2 class="logos-social__title">Logos School у соцмережах:</h2>
+
+								<ul class="logos-social__list">
+									<li class="logos-social__item">
+										<a href="#!" class="logos-social__link">
+											<img src="img/main/insta.webp" alt="Інстаграм">
+										</a>
+									</li>
+
+									<li class="logos-social__item">
+										<a href="#!" class="logos-social__link">
+											<img src="img/main/tiktok.webp" alt="Тік ток">
+										</a>
+									</li>
+
+									<li class="logos-social__item">
+										<a href="#!" class="logos-social__link">
+											<img src="img/main/facebook.webp" alt="Фейсбук">
+										</a>
+									</li>
+								</ul>
+							</div>
+
+							<div class="slider">
+								<div class="slider-stack__wrap">
+									<div class="slider-stack">
+										<div class="slider-card"><img src="img/main/lagos-social-01.webp" alt="Слайд 1" />
+										</div>
+										<div class="slider-card"><img src="img/main/lagos-social-02.webp" alt="Слайд 2" />
+										</div>
+										<div class="slider-card"><img src="img/main/lagos-social-03.webp" alt="Слайд 3" />
+										</div>
+										<div class="slider-card"><img src="img/main/lagos-social-04.webp" alt="Слайд 4" />
+										</div>
+										<div class="slider-card"><img src="img/main/lagos-social-05.webp" alt="Слайд 5" />
+										</div>
+										<div class="slider-card"><img src="img/main/lagos-social-06.webp" alt="Слайд 6" />
+										</div>
+									</div>
+								</div>
+
+
+								<div class="slider-controls">
+									<button class="slider-prev" aria-label="Назад"><i class="_icon-scroll-arrow"></i></button>
+									<button class="slider-next" aria-label="Вперед"><i class="_icon-scroll-arrow"></i></button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Відгуки -->
+
+			<section class="reviews" id="reviews">
+				<div class="reviews__container">
+					<div class="reviews__blocks">
+						<div class="reviews__top">
+							<h2 class="reviews__title">Ось, що говорять учні про Logos:</h2>
+							<div class="reviews__subtitle">І це реально ТОП.</div>
+						</div>
+
+						<div class="reviews__wrapper">
+							<div class="reviews__list">
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія1
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія2
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія3
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія4
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія5
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія6
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія7
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія8
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія9
+									</strong>
+								</div>
+
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія10
+									</strong>
+								</div>
+								<div class="reviews__item">
+
+									<div class="reviews__person">
+										<img src="img/main/review-person.webp" alt="">
+									</div>
+									<div class="reviews__info">
+										<div class="rating">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star.svg" alt="">
+											<img src="img/svg/star-outline.svg" alt="">
+										</div>
+
+										<p class="comment">
+											“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+											граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+										</p>
+									</div>
+
+									<strong class="name">
+										Марія11
+									</strong>
+								</div>
+							</div>
+
+							<div class="reviews__controls">
+								<button class="reviews__prev" aria-label="Назад"><i class="_icon-scroll-arrow"></i></button>
+								<div class="reviews__counter"><span id="review-current">1</span>/<span id="review-total">3</span></div>
+								<button class="reviews__next" aria-label="Вперед"><i class="_icon-scroll-arrow"></i></button>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="courses__huge">
+						<button class="courses__huge-btn open-popUp" data-source="reviews">Спробувати
+							безкоштовно</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Reach us -->
+
+			<section class="reach-us" id="reach-us">
+				<div class="reach-us__container">
+					<div class="reach-us__blocks">
+						<div class="reach-us__top">
+							<h2 class="reach-us__title">Тут можеш знайти нас:</h2>
+						</div>
+
+						<div class="reach-us__info">
+							<div class="reach-us__map">
+
+								<iframe class="map-frame active" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2645.451235901986!2d35.05424679468503!3d48.46705776945521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40dbe2c3b01bbe59%3A0x6b17c444477ad9b6!2z0LLRg9C70LjRhtGPINCb0LDQvNCw0L3QsCwgMTksINCU0L3RltC_0YDQviwg0JTQvdGW0L_RgNC-0L_QtdGC0YDQvtCy0YHRjNC60LAg0L7QsdC70LDRgdGC0YwsIDQ5MDAw!5e0!3m2!1suk!2sua!4v1744565967133!5m2!1suk!2sua" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+								</iframe>
+
+								<iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2537.4518792463687!2d30.4966950757746!3d50.50715838328009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4d211f239fc17%3A0x66f9095f8129f448!2z0J7QsdC-0LvQvtC90YHRjNC60LjQuSDQv9GA0L7RgdC_0LXQutGCLCAxNiwg0JrQuNGX0LIsIDAyMDAw!5e0!3m2!1suk!2sua!4v1744566579792!5m2!1suk!2sua" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+							</div>
+
+							<div class="reach-us__info-block">
+								<div class="reach-us__info-top">
+									<button class="dnipro active" data-tab="dnipro">
+										Дніпро
+									</button>
+
+									<button class="kyiv" data-tab="kyiv">
+										Київ
+									</button>
+								</div>
+
+								<div class="reach-us__info-list active dnipro-tab">
+									<div class="reach-us__info-item">
+										<div class="reach-us__info-title">Центр</div>
+
+										<ul class="locations-list">
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">вул. Ламана, 19</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">1-9 класи</p>
+												</div>
+											</li>
+
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">просп. Дмитра Яворницького,23
+													</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">9-11 класи</p>
+												</div>
+											</li>
+										</ul>
+									</div>
+
+									<div class="reach-us__info-item">
+										<div class="reach-us__info-title">Лівий берег</div>
+
+										<ul class="locations-list">
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">просп. Слобожанський, 40А</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">1-4 класи</p>
+												</div>
+											</li>
+
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">просп. Слобожанський, 50</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">5-11 класи</p>
+												</div>
+											</li>
+										</ul>
+									</div>
+
+									<div class="reach-us__info-item">
+										<div class="reach-us__info-title">Перемога-6</div>
+
+										<ul class="locations-list">
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">пров. Штабний, 4</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">1-11 класи</p>
+												</div>
+											</li>
+
+										</ul>
+									</div>
+								</div>
+
+								<div class="reach-us__info-list kyiv-tab">
+									<div class="reach-us__info-item">
+										<div class="reach-us__info-title">Ст. м. Мінська</div>
+
+										<ul class="locations-list">
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">Оболонський проспект, 16</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">1-4 класи</p>
+												</div>
+											</li>
+
+											<li class="location-item">
+												<div class="location-row">
+													<i class="_icon-point"></i>
+													<p class="location-name">пр. Володимира Івасюка, 20
+													</p>
+												</div>
+
+												<div class="location-row">
+													<i class="_icon-profile"></i>
+													<p class="location-grades">5-11 класи</p>
+												</div>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="courses__huge">
+					<div class="courses__huge__container">
+						<div class="courses__huge-blocks">
+							<button class="courses__huge-btn">Отримати деталі</button>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- FAQ -->
+
+			<!-- <section class="faq" id="faq">
+				<div class="faq_wrap">
+					<img src="img/main/faq-bg.webp" alt="" class="about-extra__bg">
+
+			<div class="faq__container">
+				<div class="faq__blocks">
+					<h2 class="faq__title">FAQ</h2>
+
+					<div class="faq-list">
+						<div class="faq-item">
+							<button class="faq-question">
+								<p>Навіщо потрібні додаткові заняття зі шкільних предметів?</p>
+								<div class="icon-plus">
+									<i class="_icon-plus"></i>
+								</div>
+							</button>
+							<div class="faq-answer">
+								<p>
+									“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+									граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я почала
+									розуміти
+									англійську на слух. Більше не плутаюся в англійській граматиці... Вчителі
+									все
+									пояснюють дуже просто і цікаво...”“Я почала розуміти англійську на слух.
+									Більше
+									не плутаюся в англійській граматиці... Вчителі все пояснюють дуже просто і
+									цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я
+									почала
+									розуміти англійську на слух. Більше не плутаюся в англійській граматиці...
+									Вчителі все пояснюють дуже просто і цікаво...”“Я почала розуміти англійську
+									на
+									слух. Більше не плутаюся в англійській граматиці... Вчителі все пояснюють
+									дуже
+									просто і цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся
+									в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+								</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button class="faq-question">
+								<p>Навіщо потрібні додаткові заняття зі шкільних предметів?</p>
+								<div class="icon-plus">
+									<i class="_icon-plus"></i>
+								</div>
+							</button>
+							<div class="faq-answer">
+								<p>
+									“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+									граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я почала
+									розуміти
+									англійську на слух. Більше не плутаюся в англійській граматиці... Вчителі
+									все
+									пояснюють дуже просто і цікаво...”“Я почала розуміти англійську на слух.
+									Більше
+									не плутаюся в англійській граматиці... Вчителі все пояснюють дуже просто і
+									цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я
+									почала
+									розуміти англійську на слух. Більше не плутаюся в англійській граматиці...
+									Вчителі все пояснюють дуже просто і цікаво...”“Я почала розуміти англійську
+									на
+									слух. Більше не плутаюся в англійській граматиці... Вчителі все пояснюють
+									дуже
+									просто і цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся
+									в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+								</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button class="faq-question">
+								<p>Навіщо потрібні додаткові заняття зі шкільних предметів?</p>
+								<div class="icon-plus">
+									<i class="_icon-plus"></i>
+								</div>
+							</button>
+							<div class="faq-answer">
+								<p>
+									“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+									граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я почала
+									розуміти
+									англійську на слух. Більше не плутаюся в англійській граматиці... Вчителі
+									все
+									пояснюють дуже просто і цікаво...”“Я почала розуміти англійську на слух.
+									Більше
+									не плутаюся в англійській граматиці... Вчителі все пояснюють дуже просто і
+									цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я
+									почала
+									розуміти англійську на слух. Більше не плутаюся в англійській граматиці...
+									Вчителі все пояснюють дуже просто і цікаво...”“Я почала розуміти англійську
+									на
+									слух. Більше не плутаюся в англійській граматиці... Вчителі все пояснюють
+									дуже
+									просто і цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся
+									в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+								</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button class="faq-question">
+								<p>Навіщо потрібні додаткові заняття зі шкільних предметів?</p>
+								<div class="icon-plus">
+									<i class="_icon-plus"></i>
+								</div>
+							</button>
+							<div class="faq-answer">
+								<p>
+									“Я почала розуміти англійську на слух. Більше не плутаюся в англійській
+									граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я почала
+									розуміти
+									англійську на слух. Більше не плутаюся в англійській граматиці... Вчителі
+									все
+									пояснюють дуже просто і цікаво...”“Я почала розуміти англійську на слух.
+									Більше
+									не плутаюся в англійській граматиці... Вчителі все пояснюють дуже просто і
+									цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”“Я
+									почала
+									розуміти англійську на слух. Більше не плутаюся в англійській граматиці...
+									Вчителі все пояснюють дуже просто і цікаво...”“Я почала розуміти англійську
+									на
+									слух. Більше не плутаюся в англійській граматиці... Вчителі все пояснюють
+									дуже
+									просто і цікаво...”“Я почала розуміти англійську на слух. Більше не плутаюся
+									в
+									англійській граматиці... Вчителі все пояснюють дуже просто і цікаво...”
+								</p>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+		</section> -->
+
+		</div>
+
+		<footer class="footer">
+			<div class="footer__container">
+
+				<!-- Десктоппна версія -->
+				<div class="footer__desctop">
+					<div class="footer__blocks">
+						<a href="#!" class="logo">
+							<img src="img/svg/logo.svg" alt="Logo">
+						</a>
+
+						<nav class="menu-below">
+							<ul class="menu-below__list">
+								<li class="menu-below__item">
+									<a href="#courses" class="menu-below__link">Переваги</a>
+								</li>
+
+								<li class="menu-below__item">
+									<a href="#education-benefits" class="menu-below__link">Про школу</a>
+								</li>
+
+								<li class="menu-below__item">
+									<a href="#reviews" class="menu-below__link">Відгуки</a>
+								</li>
+
+								<li class="menu-below__item">
+									<a href="#reach-us" class="menu-below__link">Контакти</a>
+								</li>
+
+								<!-- <li class="menu-below__item">
+                        <a href="#faq" class="menu-below__link">FAQ</a>
+                    </li> -->
+							</ul>
+						</nav>
+
+						<div class="footer__info">
+							<div class="header__info-numbers numbers">
+								<a href="tel:0503626962" class="numbers__toggle">
+									<span class="numbers__icon"><i class="_icon-phone"></i></span>
+									<span class="numbers__number">050 362 69 62</span>
+								</a>
+							</div>
+
+							<button class="header__info-btn open-popUp" aria-label="Спробувати безкоштовно">Спробувати
+								<span>безкоштовно</span></button>
+						</div>
+					</div>
+
+					<div class="footer__social">
+						<div class="footer__social__blocks">
+							<a href="#!" class="footer__social__contract">Договір-оферта</a>
+
+							<ul class="footer__social__list">
+								<li class="footer__social__item">
+									<a href="#!" class="icon">
+										<img src="img/main/instagram-footer.webp" alt="instagram">
+									</a>
+								</li>
+
+								<li class="footer__social__item">
+									<a href="#!" class="icon">
+										<img src="img/main/tiktok-footer.webp" alt="tiktok">
+									</a>
+								</li>
+
+								<li class="footer__social__item">
+									<a href="#!" class="icon">
+										<img src="img/main/facebook-footer.webp" alt="facebook">
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<!-- Мобільна версія -->
+				<div class="footer__mobile">
+					<div class="footer__mobile__blocks">
+						<div class="footer__mobile-top">
+							<a href="#!" class="logo">
+								<img src="img/svg/logo.svg" alt="Logo">
+							</a>
+
+							<button class="header__info-btn open-popUp" data-source="Footer" aria-label="Спробувати безкоштовно">Спробувати
+								<span>безкоштовно</span></button>
+						</div>
+
+						<div class="footer__mobile-wrapper">
+
+							<div class="footer__mobile-menu">
+								<nav class="menu-below">
+									<ul class="menu-below__list">
+										<li class="menu-below__item">
+											<a href="#courses" class="menu-below__link">Переваги</a>
+										</li>
+
+										<li class="menu-below__item">
+											<a href="#education-benefits" class="menu-below__link">Про школу</a>
+										</li>
+
+										<li class="menu-below__item">
+											<a href="#reviews" class="menu-below__link">Відгуки</a>
+										</li>
+
+										<li class="menu-below__item">
+											<a href="#reach-us" class="menu-below__link">Контакти</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="footer__mobile-below">
+								<div class="header__info-numbers numbers">
+									<a href="tel:0503626962" class="numbers__toggle">
+										<span class="numbers__icon"><i class="_icon-phone"></i></span>
+										<span class="numbers__number">050 362 69 62</span>
+									</a>
+								</div>
+
+								<div class="footer__social">
+									<div class="footer__social__blocks">
+
+										<ul class="footer__social__list">
+											<li class="footer__social__item">
+												<a href="#!" class="icon">
+													<img src="img/main/instagram-footer.webp" alt="instagram">
+												</a>
+											</li>
+
+											<li class="footer__social__item">
+												<a href="#!" class="icon">
+													<img src="img/main/tiktok-footer.webp" alt="tiktok">
+												</a>
+											</li>
+
+											<li class="footer__social__item">
+												<a href="#!" class="icon">
+													<img src="img/main/facebook-footer.webp" alt="facebook">
+												</a>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<p class="footer__social__contract">Договір-оферта</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250508090359"></script>
+</body>
+
+</html>
